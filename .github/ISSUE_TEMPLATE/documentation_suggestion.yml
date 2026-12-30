@@ -1,0 +1,29 @@
+name: "Documentation suggestion"
+description: "Suggest a new or improved Recipe Item Sync wiki guide."
+title: "[Docs suggestion] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove passwords, tokens, private addresses and personal information before posting. Report security vulnerabilities privately if the project provides a security contact."
+  - type: input
+    id: page
+    attributes:
+      label: "Related page or topic"
+      description: "Link a page or name the topic."
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: "Language"
+      options: ["English","French","Both","Other / unknown"]
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "What would you like to see?"
+      description: "Describe the guide or improvement and who it would help."
+    validations:
+      required: true

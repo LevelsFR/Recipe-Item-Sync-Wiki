@@ -1,0 +1,36 @@
+name: "Documentation issue"
+description: "Report an error or missing information in the Recipe Item Sync wiki."
+title: "[Docs] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove passwords, tokens, private addresses and personal information before posting. Report security vulnerabilities privately if the project provides a security contact."
+  - type: input
+    id: page
+    attributes:
+      label: "Page URL or path"
+      description: "Link to the affected page."
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: "Language"
+      options: ["English","French","Both","Other / unknown"]
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: "What needs correction?"
+      description: "Describe the issue and the expected information."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Relevant version"
+      description: "Include the mod or pack version if applicable."
+    validations:
+      required: false
